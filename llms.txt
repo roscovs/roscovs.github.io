@@ -10,7 +10,7 @@
 ## Services
 
 - [360 Photo Booth](https://roscoevent.com.au/360-booth): slow-motion 360 videos with instant sharing and an attendant. Essentials 3 hours $399, Signature 5 hours $699, Ultimate 7 hours $899. Up to 3 people on the platform at a time, or 4 on request.
-- [Photo Booth](https://roscoevent.com.au/photo-booth): self-serve iPad photo booth, delivered, set up and collected. Digital 2 hours $149, Digital 4 hours $199, Prints 2 hours $249, Prints 4 hours $349, All Night 6 hours $449.
+- [Photo Booth](https://roscoevent.com.au/photo-booth): self-serve iPad photo booth, delivered, set up and collected. Digital 2 hours $199, Digital 4 hours $249, Prints 2 hours $299, Prints 4 hours $399, All Night 6 hours $549.
 - [Photography & Videography (Rosco Visuals)](https://roscoevent.com.au/visuals): event, wedding and corporate photography and video. Photo 2 hours $450, 3 hours $590, 4 hours $750; Photo + Video 4 hours $1,590; Full Day 8 hours $3,290; team headshots 2 hours $450. Edited photos usually delivered within 7 days.
 
 ## Events
