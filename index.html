@@ -447,12 +447,20 @@ input, textarea { caret-color: var(--gel, var(--gel-360)); }
 @media print { .chat { display: none; } }
 .price-alt { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
 .price-alt strong { color: var(--ink); font-weight: 600; }
+.xmas { position: relative; z-index: 60; background: linear-gradient(90deg, #7A1530, #C8285F 50%, #7A1530); color: #fff; text-align: center; font-size: 14px; line-height: 1.4; padding: 10px 16px; }
+.xmas a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.xmas .xmas-btn { display: inline-block; margin-left: 10px; padding: 5px 14px; border-radius: 999px; background: #fff; color: #7A1530; text-decoration: none; font-weight: 600; }
+.xmas .xmas-btn:hover { background: #F2A532; color: #15161C; }
+@media (max-width: 600px) { .xmas { font-size: 13px; } .xmas .xmas-btn { display: table; margin: 8px auto 0; } }
 </style>
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-W6FSW4LB8Z');
 /* Load Google Analytics after the page has finished loading, so it never slows the first view. */
 addEventListener('load', function () { var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-W6FSW4LB8Z'; document.head.appendChild(s); });</script>
 </head>
 <body>
+
+<div class="xmas" id="xmas">🎄 <strong>Christmas &amp; New Year's Eve dates are booking fast.</strong> See <a href="/christmas-parties">Christmas party booths</a> <a class="xmas-btn" href="/contact">Check my date →</a></div>
+<script>if (new Date() >= new Date('2027-01-01T00:00:00+11:00')) document.getElementById('xmas').remove();</script>
 
 <div class="top">
   <div class="wrap">
