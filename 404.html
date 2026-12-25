@@ -356,7 +356,7 @@ input, textarea { caret-color: var(--gel, var(--gel-360)); }
       if (!stuck && y > 48) bar.classList.add('stuck');
       else if (stuck && y < 8) bar.classList.remove('stuck');
     };
-    onScroll();
+    requestAnimationFrame(onScroll);
     window.addEventListener('scroll', onScroll, { passive: true });
   }
   var nav = document.querySelector('.nav');
