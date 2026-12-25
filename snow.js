@@ -34,30 +34,50 @@
   resize();
   window.addEventListener('resize', resize);
 
-  var running = true;
+  /* draw each flake size once, then reuse it: live blur on every frame is slow on phones */
+  var PAD = 5, sprites = {};
+  function sprite(r) {
+    var k = Math.round(r * 5) / 5;
+    if (sprites[k]) return sprites[k];
+    var s = document.createElement('canvas');
+    s.width = s.height = Math.ceil((k * dpr + PAD) * 2);
+    var x = s.getContext('2d');
+    /* soft grey edge so flakes still show on the light page background */
+    x.shadowColor = 'rgba(70,90,120,0.55)';
+    x.shadowBlur = 3;
+    x.fillStyle = '#fff';
+    x.beginPath();
+    x.arc(s.width / 2, s.width / 2, k * dpr, 0, Math.PI * 2);
+    x.fill();
+    return (sprites[k] = s);
+  }
+
+  var running = false, raf = 0;
   document.addEventListener('visibilitychange', function () {
-    running = !document.hidden;
-    if (running) requestAnimationFrame(tick);
+    if (document.hidden) { running = false; cancelAnimationFrame(raf); }
+    else start();
   });
 
   function tick() {
     if (!running) return;
     ctx.clearRect(0, 0, W, H);
-    /* soft grey edge so flakes still show on the light page background */
-    ctx.shadowColor = 'rgba(70,90,120,0.55)';
-    ctx.shadowBlur = 3;
     for (var i = 0; i < flakes.length; i++) {
       var f = flakes[i];
       f.sway += 0.01;
       f.y += f.vy;
       f.x += Math.sin(f.sway) * 0.4;
       if (f.y > H + 10) flakes[i] = f = flake(true);
-      ctx.beginPath();
-      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(255,255,255,' + f.a + ')';
-      ctx.fill();
+      var s = sprite(f.r), d = s.width / dpr;
+      ctx.globalAlpha = f.a;
+      ctx.drawImage(s, f.x - d / 2, f.y - d / 2, d, d);
     }
-    requestAnimationFrame(tick);
+    raf = requestAnimationFrame(tick);
   }
-  requestAnimationFrame(tick);
+  function start() {
+    if (running || document.hidden) return;
+    running = true;
+    raf = requestAnimationFrame(tick);
+  }
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start);
 })();

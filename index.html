@@ -155,6 +155,8 @@ a { color: inherit; }
   padding-block: clamp(56px, 10vw, 130px) clamp(64px, 10vw, 120px);
 }
 .hero-eyebrow { color: var(--hero-muted); margin: 0 0 18px; }
+.hero-h1 { margin: 0; font: inherit; }
+.hero-h1 > span { display: block; }
 .wordmark {
   margin: 0;
   font-family: var(--f-display);
@@ -482,8 +484,10 @@ addEventListener('load', function () { var s = document.createElement('script');
   <div class="orbit" aria-hidden="true"></div>
   <div class="wrap hero-body">
     <p class="mono hero-eyebrow">Melbourne &amp; all of Victoria · Photo &amp; Video</p>
-    <h1 class="wordmark" aria-label="Rosco"><span>R</span><span class="o-ring">O</span><span>SCO</span></h1>
-    <p class="hero-sub">Event photography, 360 photo booths and photo booth hire in Melbourne. Choose the one that suits your night.</p>
+    <h1 class="hero-h1">
+      <span class="wordmark" role="img" aria-label="Rosco"><span>R</span><span class="o-ring">O</span><span>SCO</span></span>
+      <span class="hero-sub">Event photography, 360 photo booths and photo booth hire in Melbourne. Choose the one that suits your night.</span>
+    </h1>
     <a class="hero-cta" href="#choose">Choose your service <span aria-hidden="true">↓</span></a>
   </div>
   <div class="wrap">
@@ -505,7 +509,7 @@ addEventListener('load', function () { var s = document.createElement('script');
     <div class="cards">
       <article class="card" id="rosco-360">
         <div class="card-art">
-          <img src="logo-360-960.png" srcset="logo-360-480.png 480w, logo-360-960.png 960w" sizes="(max-width: 880px) min(70vw, 420px), 340px" loading="lazy" decoding="async" alt="Rosco 360 Photobooth logo, 360 photo booth hire Melbourne" width="1000" height="408">
+          <img src="logo-360-960.webp" srcset="logo-360-480.webp 480w, logo-360-960.webp 960w" sizes="(max-width: 880px) min(70vw, 420px), 340px" loading="lazy" decoding="async" alt="Rosco 360 Photobooth logo, 360 photo booth hire Melbourne" width="1000" height="408">
         </div>
         <div class="card-body">
           <span class="tag mono">360° video</span>
@@ -523,7 +527,7 @@ addEventListener('load', function () { var s = document.createElement('script');
 
       <article class="card booth" id="rosco-booth">
         <div class="card-art">
-          <img src="logo-photobooth-960.png" srcset="logo-photobooth-480.png 480w, logo-photobooth-960.png 960w" sizes="(max-width: 880px) min(70vw, 420px), 340px" loading="lazy" decoding="async" alt="Rosco Photobooth logo, photo booth hire Melbourne" width="1000" height="408">
+          <img src="logo-photobooth-960.webp" srcset="logo-photobooth-480.webp 480w, logo-photobooth-960.webp 960w" sizes="(max-width: 880px) min(70vw, 420px), 340px" loading="lazy" decoding="async" alt="Rosco Photobooth logo, photo booth hire Melbourne" width="1000" height="408">
         </div>
         <div class="card-body">
           <span class="tag mono">Self-serve iPad booth</span>
@@ -542,7 +546,7 @@ addEventListener('load', function () { var s = document.createElement('script');
 
       <article class="card visuals" id="rosco-visuals">
         <div class="card-art">
-          <img src="logo-visuals-960.png" srcset="logo-visuals-480.png 480w, logo-visuals-960.png 960w" sizes="(max-width: 880px) min(70vw, 420px), 340px" loading="lazy" decoding="async" alt="Rosco Visuals logo, Rosco photography and videography Melbourne" width="1000" height="417">
+          <img src="logo-visuals-960.webp" srcset="logo-visuals-480.webp 480w, logo-visuals-960.webp 960w" sizes="(max-width: 880px) min(70vw, 420px), 340px" loading="lazy" decoding="async" alt="Rosco Visuals logo, Rosco photography and videography Melbourne" width="1000" height="417">
         </div>
         <div class="card-body">
           <span class="tag mono">Photo &amp; videography</span>
