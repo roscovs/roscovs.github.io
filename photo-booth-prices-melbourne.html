@@ -224,6 +224,8 @@ input, textarea { caret-color: var(--gel, var(--gel-360)); }
 
 /* Guides */
 .prose { max-width: 70ch; }
+.short-answer { margin: 0 0 44px; padding: 22px 24px 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.prose .short-answer .mono { font-size: 12px; color: var(--gel); margin-bottom: 10px; }
 .prose h2 { margin: 48px 0 14px; font-family: var(--f-display); font-weight: 900; text-transform: uppercase; font-size: clamp(30px, 4vw, 42px); line-height: 1; text-wrap: balance; }
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { margin: 28px 0 8px; font-size: 19px; font-weight: 600; line-height: 1.3; }
@@ -372,6 +374,11 @@ addEventListener('load', function () { var s = document.createElement('script');
   <section class="section">
     <div class="wrap">
       <article class="prose">
+        <div class="short-answer">
+          <p class="mono">The short answer</p>
+          <p>In October 2026, a 360 booth in Melbourne mostly cost about <strong>$550 to $850</strong> for 3 hours. A photo booth with an attendant was about <strong>$450 to $650</strong> for 3 hours, and self-serve booths started from about $100 for 2 hours.</p>
+          <p>Rosco charges <strong>$399</strong> for a 3-hour 360 booth, and <strong>$199</strong> for a 2-hour self-serve photo booth, or $299 with prints.</p>
+        </div>
         <h2>Typical prices in Melbourne</h2>
         <p>We checked the advertised prices of photo booth and 360 booth companies around Melbourne in October 2026. Prices change often and depend on what&#x27;s included, so treat these as rough ranges, not quotes.</p>
         <div class="table-scroll">

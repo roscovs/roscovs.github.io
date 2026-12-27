@@ -94,6 +94,11 @@ a { color: inherit; }
 .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--gel); margin-bottom: 10px; }
 .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gel); }
 
+.facts { margin: 0; border-top: 1px solid var(--line); }
+.facts div { display: grid; grid-template-columns: minmax(120px, 170px) minmax(0, 1fr); gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--muted); padding-top: 4px; }
+.facts dd { margin: 0; font-size: 17px; }
+.facts a { color: var(--gel); font-weight: 600; }
 .story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 48px; align-items: start; }
 .story h2 { margin: 0; font-family: var(--f-display); font-weight: 900; text-transform: uppercase; font-size: clamp(38px, 5.5vw, 60px); line-height: 0.95; }
 .story-body p { margin: 0 0 18px; font-size: 18px; }
@@ -285,6 +290,26 @@ addEventListener('load', function () { var s = document.createElement('script');
         <p>Today we cover weddings, birthdays, school formals and corporate events right across Victoria. Whether it's a spin on the 360 booth, a print from the photo booth or a full photo and video package, our own team delivers, sets up and packs down every booking.</p>
         <p>You focus on the celebration. We take care of the lights, the camera and the queue.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap story">
+      <div>
+        <span class="eyebrow mono">Quick facts</span>
+        <h2>Rosco at a glance</h2>
+      </div>
+      <dl class="facts">
+        <div><dt class="mono">What we do</dt><dd><a href="/360-booth">360 photo booth hire</a>, <a href="/photo-booth">self-serve photo booth hire</a>, and <a href="/visuals">event photography and video</a></dd></div>
+        <div><dt class="mono">Where</dt><dd>Based in Melbourne, covering all of Victoria. Travel fees may apply.</dd></div>
+        <div><dt class="mono">360 booth</dt><dd>From $399 for 3 hours, with an attendant</dd></div>
+        <div><dt class="mono">Photo booth</dt><dd>From $199 for 2 hours, or $299 with unlimited prints</dd></div>
+        <div><dt class="mono">Photography</dt><dd>From $450 for 2 hours</dd></div>
+        <div><dt class="mono">Always included</dt><dd>Delivery, setup and pack-down</dd></div>
+        <div><dt class="mono">Google rating</dt><dd>5.0 from 12 reviews (December 2026)</dd></div>
+        <div><dt class="mono">Hours</dt><dd>7am to midnight, every day</dd></div>
+        <div><dt class="mono">Contact</dt><dd><a href="tel:+61461277549">0461 277 549</a> or <a href="/contact">send an enquiry</a></dd></div>
+      </dl>
     </div>
   </section>
 
